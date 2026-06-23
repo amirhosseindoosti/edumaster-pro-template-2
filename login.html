@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود به حساب کاربری | EduMaster PRO</title>
+  <meta name="description" content="ورود دانشجو به پنل کاربری EduMaster PRO">
+  
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo">EduMaster</a>
+
+    <nav class="nav">
+      <a href="index.html">خانه</a>
+      <a href="courses.html">دوره‌ها</a>
+      <a href="login.html" class="active">ورود</a>
+    </nav>
+
+    <button class="theme-toggle" aria-label="تغییر تم">🌙</button>
+  </div>
+</header>
+
+<main class="auth-page">
+  <div class="container auth-container">
+
+    <div class="auth-card">
+
+      <h1>ورود به حساب کاربری</h1>
+      <p class="auth-subtitle">برای دسترسی به دوره‌های خود وارد شوید</p>
+
+      <form action="dashboard.html" method="get" class="auth-form">
+
+        <div class="form-group">
+          <label for="email">ایمیل</label>
+          <input type="email" id="email" required placeholder="example@email.com">
+        </div>
+
+        <div class="form-group">
+          <label for="password">رمز عبور</label>
+          <input type="password" id="password" required placeholder="رمز عبور">
+        </div>
+
+        <div class="form-options">
+          <label>
+            <input type="checkbox">
+            مرا به خاطر بسپار
+          </label>
+          <a href="#">فراموشی رمز؟</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          ورود به پنل
+        </button>
+
+      </form>
+
+      <div class="auth-footer">
+        حساب کاربری ندارید؟
+        <a href="register.html">ثبت‌نام کنید</a>
+      </div>
+
+      <div class="back-home">
+        <a href="index.html">← بازگشت به سایت</a>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    © 2026 EduMaster PRO
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

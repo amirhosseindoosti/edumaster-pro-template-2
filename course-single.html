@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آموزش جامع ری‌اکت | EduMaster</title>
+  <meta name="description" content="صفحه جزئیات دوره آموزش جامع ری‌اکت در قالب EduMaster.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="site-body">
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__text">EDUMASTER</span></a>
+      <nav class="nav" aria-label="منوی اصلی">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">خانه</a></li>
+          <li class="nav__item"><a class="nav__link" href="courses.html">دوره‌ها</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" id="themeToggle" aria-label="تغییر حالت نمایش">
+          <span class="theme-toggle__icon">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="مسیر صفحه">
+          <a class="breadcrumb__link" href="index.html">خانه</a>
+          <span class="breadcrumb__separator">/</span>
+          <a class="breadcrumb__link" href="courses.html">دوره‌ها</a>
+          <span class="breadcrumb__separator">/</span>
+          <span class="breadcrumb__current">آموزش جامع ری‌اکت</span>
+        </nav>
+
+        <div class="course-single">
+          <div class="course-single__content">
+            <span class="badge badge--primary">پرفروش‌ترین دوره</span>
+            <h1 class="course-single__title">آموزش جامع ری‌اکت</h1>
+            <p class="course-single__text">
+              در این دوره به صورت پروژه‌محور با React، کامپوننت‌ها، مدیریت state،
+              ساخت رابط کاربری مدرن و اتصال به API آشنا می‌شوید.
+            </p>
+
+            <div class="course-single__features">
+              <div class="info-box">۴۲ ساعت آموزش ویدیویی</div>
+              <div class="info-box">۲۱ پروژه عملی</div>
+              <div class="info-box">پشتیبانی مدرس</div>
+            </div>
+          </div>
+
+          <aside class="course-sidebar">
+            <img class="course-sidebar__image" src="images/course-react.png" alt="دوره React">
+            <div class="course-sidebar__card">
+              <div class="course-sidebar__price">۷۹۹,۰۰۰ تومان</div>
+              <a href="login.html" class="button button--primary button--full">ثبت‌نام در دوره</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- شروع بخش سرفصل‌های دوره (آکاردئون) -->
+<section class="curriculum-container" style="max-width: 1200px; margin: 40px auto; padding: 0 20px; font-family: 'Vazirmatn', sans-serif; direction: rtl;">
+    <div class="section-header" style="display: flex; align-items: center; gap: 10px; margin-bottom: 25px;">
+        <div style="width: 5px; height: 30px; background: #2563eb; border-radius: 10px;"></div>
+        <h2 style="font-size: 1.5rem; color: #1f2937;">سرفصل‌های دوره (آنچه یاد می‌گیرید)</h2>
+    </div>
+
+    <div class="accordion">
+        <!-- فصل اول -->
+        <div class="accordion-item">
+            <button class="accordion-button" onclick="toggleAccordion(this)">
+                <div class="button-right">
+                    <span class="folder-icon">📂</span>
+                    <span class="chapter-title">فصل اول: مقدمات و راه‌اندازی محیط کدنویسی</span>
+                </div>
+                <div class="button-left">
+                    <span class="lesson-meta">۴ جلسه (۴۵ دقیقه)</span>
+                    <span class="arrow-icon">▼</span>
+                </div>
+            </button>
+            <div class="accordion-content">
+                <ul class="lesson-list">
+                    <li>
+                        <div class="lesson-info">
+                            <span class="play-icon">▶</span>
+                            <span class="lesson-name">۱. معرفی دوره و پیش‌نیازها</span>
+                        </div>
+                        <span class="badge-free">رایگان</span>
+                    </li>
+                    <li>
+                        <div class="lesson-info">
+                            <span class="play-icon">▶</span>
+                            <span class="lesson-name">۲. نصب Node.js و ویرایشگر VS Code</span>
+                        </div>
+                        <span class="lesson-time">۱۲:۱۰</span>
+                    </li>
+                    <li>
+                        <div class="lesson-info">
+                            <span class="play-icon">▶</span>
+                            <span class="lesson-name">۳. ساخت اولین پروژه با Create React App</span>
+                        </div>
+                        <span class="lesson-time">۱۵:۴۵</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- فصل دوم -->
+        <div class="accordion-item" style="margin-top: 15px;">
+            <button class="accordion-button" onclick="toggleAccordion(this)">
+                <div class="button-right">
+                    <span class="folder-icon">📂</span>
+                    <span class="chapter-title">فصل دوم: مفاهیم پایه JSX و Components</span>
+                </div>
+                <div class="button-left">
+                    <span class="lesson-meta">۶ جلسه (۱۲۰ دقیقه)</span>
+                    <span class="arrow-icon">▼</span>
+                </div>
+            </button>
+            <div class="accordion-content">
+                <ul class="lesson-list">
+                    <li>
+                        <div class="lesson-info">
+                            <span class="lock-icon">🔒</span>
+                            <span class="lesson-name">۴. آشنایی با سینتکس JSX</span>
+                        </div>
+                        <span class="lesson-time">۲۲:۰۰</span>
+                    </li>
+                    <li>
+                        <div class="lesson-info">
+                            <span class="lock-icon">🔒</span>
+                            <span class="lesson-name">۵. ساخت اولین کامپوننت فانکشنال</span>
+                        </div>
+                        <span class="lesson-time">۳۰:۱۵</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- پایان بخش سرفصل‌های دوره -->
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">© ۲۰۲۶ EduMaster</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

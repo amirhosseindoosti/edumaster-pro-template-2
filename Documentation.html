@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EduMaster PRO Documentation</title>
+
+<style>
+
+body{
+font-family:tahoma, sans-serif;
+background:#f5f6fa;
+color:#222;
+margin:0;
+padding:40px;
+line-height:1.9;
+}
+
+.container{
+max-width:950px;
+margin:auto;
+background:#ffffff;
+padding:40px;
+border-radius:12px;
+box-shadow:0 15px 40px rgba(0,0,0,0.08);
+}
+
+h1{
+margin-top:0;
+color:#111;
+}
+
+h2{
+margin-top:40px;
+color:#333;
+border-bottom:1px solid #eee;
+padding-bottom:10px;
+}
+
+code{
+background:#f1f2f6;
+padding:5px 10px;
+border-radius:6px;
+font-size:14px;
+}
+
+ul{
+padding-right:20px;
+}
+
+li{
+margin:8px 0;
+}
+
+.note{
+background:#eef4ff;
+padding:15px;
+border-radius:8px;
+margin-top:20px;
+}
+
+.footer{
+margin-top:50px;
+font-size:14px;
+color:#777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>راهنمای قالب EduMaster PRO</h1>
+
+<p>
+قالب <strong>EduMaster PRO</strong> یک قالب مدرن و سبک برای ساخت وبسایت‌های آموزشی،
+فروش دوره‌های آنلاین، معرفی مدرس و ایجاد لندینگ حرفه‌ای است.
+</p>
+
+<p>
+این قالب با <strong>HTML ،CSS و JavaScript</strong> توسعه داده شده
+و بدون نیاز به هیچ فریمورکی قابل استفاده و سفارشی‌سازی است.
+</p>
+
+<h2>ویژگی‌های قالب</h2>
+
+<ul>
+
+<li>طراحی مدرن و تمیز</li>
+
+<li>کاملاً ریسپانسیو برای موبایل و دسکتاپ</li>
+
+<li>دارای حالت روشن و تاریک</li>
+
+<li>ساختار کدنویسی ساده و قابل توسعه</li>
+
+<li>مناسب برای فروش دوره و سایت آموزشی</li>
+
+</ul>
+
+<h2>ساختار فایل‌های پروژه</h2>
+
+<p>ساختار اصلی پروژه به شکل زیر است:</p>
+
+<ul>
+
+<li><code>index.html</code> — صفحه اصلی و لندینگ سایت</li>
+
+<li><code>courses.html</code> — صفحه لیست دوره‌ها و فیلتر دوره‌ها</li>
+
+<li><code>course-single.html</code> — صفحه جزئیات هر دوره</li>
+
+<li><code>login.html</code> — صفحه ورود و ثبت‌نام کاربران</li>
+
+<li><code>dashboard.html</code> — پنل کاربری دانشجو</li>
+
+<li><code>404.html</code> — صفحه خطا</li>
+
+<li><code>css/style.css</code> — فایل اصلی تمام استایل‌ها</li>
+
+<li><code>css/style.min.css</code> — نسخه فشرده CSS</li>
+
+<li><code>js/script.js</code> — فایل تعاملات قالب</li>
+
+<li><code>js/script.min.js</code> — نسخه فشرده JavaScript</li>
+
+</ul>
+
+<p>
+نکته مهم: فایل <code>index.html</code> باید در ریشه پروژه قرار بگیرد.
+</p>
+
+<h2>نحوه اجرای قالب</h2>
+
+<p>
+برای اجرای قالب کافی است فایل
+<code>index.html</code>
+را در مرورگر باز کنید.
+</p>
+
+<p>
+این قالب نیاز به نصب یا تنظیمات خاصی ندارد و به صورت مستقیم اجرا می‌شود.
+</p>
+
+<h2>نحوه تغییر رنگ اصلی قالب</h2>
+
+<p>
+برای تغییر رنگ اصلی قالب وارد فایل زیر شوید:
+</p>
+
+<code>css/style.css</code>
+
+<p>
+در ابتدای فایل بخشی به نام
+<code>:root</code>
+وجود دارد که متغیرهای رنگی قالب در آن تعریف شده‌اند.
+</p>
+
+<p>
+به عنوان مثال:
+</p>
+
+<code>--primary</code>
+
+<p>
+با تغییر مقدار این متغیر می‌توانید رنگ اصلی کل قالب را تغییر دهید.
+</p>
+
+<p>
+حالت تاریک قالب نیز در بخش زیر تعریف شده است:
+</p>
+
+<code>html[data-theme="dark"]</code>
+
+<h2>حالت روشن و تاریک</h2>
+
+<p>
+این قالب دارای قابلیت
+<strong>Light Mode / Dark Mode</strong>
+است.
+</p>
+
+<p>
+انتخاب کاربر در مرورگر ذخیره می‌شود و در بازدیدهای بعدی نیز همان حالت فعال خواهد بود.
+</p>
+
+<p>
+اسکریپت مربوط به این قابلیت در فایل زیر قرار دارد:
+</p>
+
+<code>js/script.js</code>
+
+<h2>نحوه تغییر فونت سایت</h2>
+
+<p>
+اگر قصد دارید فونت قالب را تغییر دهید،
+فایل
+<code>css/style.css</code>
+را باز کنید.
+</p>
+
+<p>
+در بخش
+<code>body</code>
+مقدار
+<code>font-family</code>
+را به فونت دلخواه خود تغییر دهید.
+</p>
+
+<p>
+می‌توانید از فونت‌های گوگل یا فونت‌های سفارشی استفاده کنید.
+</p>
+
+<h2>بهینه‌سازی تصاویر</h2>
+
+<p>
+برای داشتن نمایش حرفه‌ای‌تر در سایت پیشنهاد می‌شود:
+</p>
+
+<ul>
+
+<li>ابعاد تصاویر ثابت باشد.</li>
+
+<li>حجم تصاویر قبل از آپلود بهینه شود.</li>
+
+<li>نام فایل‌ها کوتاه و خوانا انتخاب شود.</li>
+
+</ul>
+
+<h2>نکات انتشار در GitHub Pages</h2>
+
+<ul>
+
+<li>از مسیرهای نسبی مانند <code>css/style.css</code> استفاده کنید.</li>
+
+<li>نام فایل‌ها را با حروف کوچک نگه دارید.</li>
+
+<li>فایل <code>index.html</code> باید در ریشه پروژه قرار بگیرد.</li>
+
+<li>تصاویر را در پوشه <code>images</code> قرار دهید.</li>
+
+</ul>
+
+<h2>کاربرد قالب</h2>
+
+<p>
+این قالب برای پروژه‌های زیر مناسب است:
+</p>
+
+<ul>
+
+<li>سایت فروش دوره آموزشی</li>
+
+<li>وبسایت مدرس و مدرسه آنلاین</li>
+
+<li>پلتفرم آموزش آنلاین</li>
+
+<li>معرفی دوره‌های آموزشی</li>
+
+</ul>
+
+<div class="note">
+
+این قالب برای توسعه‌دهندگان، مدرس‌ها و استارتاپ‌های آموزشی طراحی شده است.
+
+</div>
+
+<div class="footer">
+
+EduMaster PRO Template Documentation
+
+</div>
+
+</div>
+
+</body>
+
+</html>

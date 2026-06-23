@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پنل کاربری | EduMaster</title>
+  <meta name="description" content="پنل کاربری دانشجو در سایت آموزشی EduMaster">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="site-body">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__text">EDUMASTER</span>
+      </a>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">خانه</a></li>
+          <li><a class="nav__link" href="courses.html">دوره‌ها</a></li>
+          <li><a class="nav__link nav__link--active" href="dashboard.html">پنل من</a></li>
+          <li><a class="nav__link" href="login.html">ورود / ثبت‌نام</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" aria-label="تغییر حالت">🌙</button>
+        <a href="login.html" class="button button--secondary">خروج</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="dashboard">
+      <div class="container dashboard__grid">
+
+        <aside class="dashboard-sidebar">
+          <div class="dashboard-sidebar__profile">
+            <img class="dashboard-sidebar__avatar" src="images/avatar-student.png" alt="آواتار دانشجو">
+            <h2 class="dashboard-sidebar__name">علی رضایی</h2>
+            <p class="dashboard-sidebar__role">دانشجوی فعال</p>
+          </div>
+
+          <nav class="dashboard-sidebar__nav">
+            <a class="dashboard-sidebar__link dashboard-sidebar__link--active" href="#overview">پیشخوان</a>
+            <a class="dashboard-sidebar__link" href="#courses">دوره‌های من</a>
+            <a class="dashboard-sidebar__link" href="#orders">تاریخچه سفارشات</a>
+            <a class="dashboard-sidebar__link" href="#favorites">علاقه‌مندی‌ها</a>
+            <a class="dashboard-sidebar__link" href="#tickets">تیکت‌های پشتیبانی</a>
+            <a class="dashboard-sidebar__link" href="#certificates">گواهینامه‌ها</a>
+            <a class="dashboard-sidebar__link" href="#settings">تنظیمات حساب</a>
+          </nav>
+        </aside>
+
+        <div class="dashboard-content">
+
+          <section id="overview" class="dashboard-welcome">
+            <h1 class="dashboard-welcome__title">سلام، علی عزیز!</h1>
+            <p class="dashboard-welcome__text">
+              خوش برگشتی. اینجا خلاصه‌ای از وضعیت یادگیری تو را می‌بینی.
+            </p>
+          </section>
+
+          <section class="dashboard-stats">
+            <div class="dashboard-stat">
+              <span class="dashboard-stat__number">۳</span>
+              <span>دوره فعال</span>
+            </div>
+            <div class="dashboard-stat">
+              <span class="dashboard-stat__number">۱۲</span>
+              <span>درس تکمیل‌شده</span>
+            </div>
+            <div class="dashboard-stat">
+              <span class="dashboard-stat__number">۲</span>
+              <span>تیکت باز</span>
+            </div>
+          </section>
+
+          <section id="courses" class="dashboard-section">
+            <div class="section-heading" style="text-align:right;">
+              <span class="section-heading__eyebrow">آموزش‌های من</span>
+              <h2 class="section-heading__title">دوره‌های من</h2>
+              <p class="section-heading__text">لیست دوره‌هایی که خریداری کرده‌ای و در حال مشاهده آن‌ها هستی.</p>
+            </div>
+
+            <div class="dashboard-courses">
+              <article class="dashboard-course-card">
+                <h3 class="dashboard-course-card__title">آموزش جامع ری‌اکت</h3>
+                <p class="dashboard-course-card__progress">پیشرفت: ۷۵٪</p>
+                <a href="course-single.html" class="button button--small button--primary">ادامه یادگیری</a>
+              </article>
+
+              <article class="dashboard-course-card">
+                <h3 class="dashboard-course-card__title">UI/UX حرفه‌ای</h3>
+                <p class="dashboard-course-card__progress">پیشرفت: ۴۰٪</p>
+                <a href="course-single.html" class="button button--small button--primary">ادامه یادگیری</a>
+              </article>
+
+              <article class="dashboard-course-card">
+                <h3 class="dashboard-course-card__title">Python برای بازار کار</h3>
+                <p class="dashboard-course-card__progress">پیشرفت: ۲۰٪</p>
+                <a href="course-single.html" class="button button--small button--primary">ادامه یادگیری</a>
+              </article>
+            </div>
+          </section>
+
+          <section id="orders" class="dashboard-box">
+            <h2 class="dashboard-box__title">تاریخچه سفارشات</h2>
+            <div class="table-responsive">
+              <table class="edu-table">
+                <thead>
+                  <tr>
+                    <th>شماره سفارش</th>
+                    <th>محصول</th>
+                    <th>مبلغ</th>
+                    <th>وضعیت</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#1024</td>
+                    <td>آموزش جامع ری‌اکت</td>
+                    <td>۷۹۹,۰۰۰ تومان</td>
+                    <td><span class="status status--success">پرداخت شده</span></td>
+                  </tr>
+                  <tr>
+                    <td>#1025</td>
+                    <td>UI/UX حرفه‌ای</td>
+                    <td>۶۴۹,۰۰۰ تومان</td>
+                    <td><span class="status status--success">پرداخت شده</span></td>
+                  </tr>
+                  <tr>
+                    <td>#1026</td>
+                    <td>Python برای بازار کار</td>
+                    <td>۸۹۹,۰۰۰ تومان</td>
+                    <td><span class="status status--warning">در انتظار</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="favorites" class="dashboard-box">
+            <h2 class="dashboard-box__title">علاقه‌مندی‌ها</h2>
+            <div class="dashboard-courses">
+              <article class="dashboard-course-card">
+                <h3 class="dashboard-course-card__title">هوش مصنوعی برای تولید محتوا</h3>
+                <p class="dashboard-course-card__progress">ذخیره‌شده برای بررسی بعدی</p>
+                <a href="course-single.html" class="button button--small button--secondary">مشاهده</a>
+              </article>
+
+              <article class="dashboard-course-card">
+                <h3 class="dashboard-course-card__title">مسیر ورود به فریلنسری</h3>
+                <p class="dashboard-course-card__progress">ذخیره‌شده برای بررسی بعدی</p>
+                <a href="course-single.html" class="button button--small button--secondary">مشاهده</a>
+              </article>
+            </div>
+          </section>
+
+          <section id="tickets" class="dashboard-box">
+            <h2 class="dashboard-box__title">تیکت‌های پشتیبانی</h2>
+            <div class="table-responsive">
+              <table class="edu-table">
+                <thead>
+                  <tr>
+                    <th>موضوع</th>
+                    <th>بخش</th>
+                    <th>وضعیت</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>مشکل دسترسی به دوره ری‌اکت</td>
+                    <td>پشتیبانی آموزشی</td>
+                    <td><span class="status status--warning">در انتظار پاسخ</span></td>
+                  </tr>
+                  <tr>
+                    <td>درخواست فاکتور خرید</td>
+                    <td>مالی</td>
+                    <td><span class="status status--success">پاسخ داده شده</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <form class="auth-form" action="#" method="post" style="margin-top:24px;">
+              <div class="auth-form__group">
+                <label class="auth-form__label" for="ticket-title">موضوع تیکت</label>
+                <input class="auth-form__input" id="ticket-title" type="text" placeholder="مثلاً مشکل در مشاهده ویدئو">
+              </div>
+
+              <div class="auth-form__group">
+                <label class="auth-form__label" for="ticket-message">متن تیکت</label>
+                <textarea class="auth-form__textarea" id="ticket-message" placeholder="پیام خودت را اینجا بنویس..."></textarea>
+              </div>
+
+              <button class="button button--primary" type="submit">ارسال تیکت</button>
+            </form>
+          </section>
+
+          <section id="certificates" class="dashboard-box">
+            <h2 class="dashboard-box__title">گواهینامه‌ها</h2>
+            <div class="dashboard-courses">
+              <article class="dashboard-course-card">
+                <h3 class="dashboard-course-card__title">گواهینامه آموزش جامع ری‌اکت</h3>
+                <p class="dashboard-course-card__progress">وضعیت: آماده دانلود</p>
+                <a href="#" class="button button--small button--primary">دانلود گواهینامه</a>
+              </article>
+
+              <article class="dashboard-course-card">
+                <h3 class="dashboard-course-card__title">گواهینامه UI/UX حرفه‌ای</h3>
+                <p class="dashboard-course-card__progress">وضعیت: در حال تکمیل</p>
+                <a href="#" class="button button--small button--secondary">مشاهده وضعیت</a>
+              </article>
+            </div>
+          </section>
+
+          <section id="settings" class="dashboard-box">
+            <h2 class="dashboard-box__title">تنظیمات حساب</h2>
+
+            <form class="auth-form" action="#" method="post">
+              <div class="auth-form__group">
+                <label class="auth-form__label" for="full-name">نام و نام خانوادگی</label>
+                <input class="auth-form__input" id="full-name" type="text" value="علی رضایی">
+              </div>
+
+              <div class="auth-form__group">
+                <label class="auth-form__label" for="email">ایمیل</label>
+                <input class="auth-form__input" id="email" type="email" value="ali@example.com">
+              </div>
+
+              <div class="auth-form__group">
+                <label class="auth-form__label" for="password">رمز عبور جدید</label>
+                <input class="auth-form__input" id="password" type="password" placeholder="رمز عبور جدید">
+              </div>
+
+              <button class="button button--primary" type="submit">ذخیره تغییرات</button>
+            </form>
+          </section>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">© ۲۰۲۶ EduMaster - پنل کاربری دانشجو</p>
+      <div class="footer__nav">
+        <a class="footer__link" href="index.html">خانه</a>
+        <a class="footer__link" href="courses.html">دوره‌ها</a>
+        <a class="footer__link" href="dashboard.html">پنل من</a>
+        <a class="footer__link" href="login.html">خروج</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.querySelector('.theme-toggle');
+    const html = document.documentElement;
+
+    const savedTheme = localStorage.getItem('edumaster-theme');
+    if (savedTheme) {
+      html.dataset.theme = savedTheme;
+      if (themeToggle) {
+        themeToggle.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+      }
+    }
+
+    themeToggle?.addEventListener('click', () => {
+      const nextTheme = html.dataset.theme === 'dark' ? 'light' : 'dark';
+      html.dataset.theme = nextTheme;
+      localStorage.setItem('edumaster-theme', nextTheme);
+      themeToggle.textContent = nextTheme === 'dark' ? '☀️' : '🌙';
+    });
+  </script>
+
+</body>
+</html>
